@@ -1,5 +1,11 @@
 # ts-result
 
+## 0.2.0
+
+### Minor Changes
+
+- a217549: create README file
+
 ## 0.1.3
 
 ### Patch Changes
